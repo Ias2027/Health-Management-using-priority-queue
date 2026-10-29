@@ -1,0 +1,13 @@
+.git
+.idea
+.codex
+.env
+.env.*
+application-local.properties
+target
+*.log
+*.class
+*.jar
+node_modules
+maven.zip
+apache-maven

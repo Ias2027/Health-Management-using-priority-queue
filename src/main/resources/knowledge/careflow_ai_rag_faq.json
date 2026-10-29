@@ -1,0 +1,503 @@
+[
+  {
+    "id": "CFFAQ001",
+    "title": "How do I book an appointment?",
+    "question": "How do I book an appointment?",
+    "answer": "Sign in to CareFlow AI, open Book Appointment, choose a department or doctor, select an available date and time, review the details, and confirm. The system should create the appointment only after you explicitly confirm and the server validates availability.",
+    "category": "appointments",
+    "keywords": [
+      "book appointment",
+      "booking",
+      "schedule"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ002",
+    "title": "Can the AI assistant book an appointment automatically?",
+    "question": "Can the AI assistant book an appointment automatically?",
+    "answer": "The AI assistant can collect preferences and show a proposed booking. It must ask you to confirm. The backend must validate the selected doctor, slot, patient identity, and booking rules before saving.",
+    "category": "appointments",
+    "keywords": [
+      "AI booking",
+      "assistant",
+      "confirmation"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ003",
+    "title": "How can I see my upcoming appointments?",
+    "question": "How can I see my upcoming appointments?",
+    "answer": "Sign in and open My Appointments. The application should show only appointments associated with your authenticated patient account.",
+    "category": "appointments",
+    "keywords": [
+      "upcoming",
+      "appointments",
+      "patient portal"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ004",
+    "title": "How do I cancel an appointment?",
+    "question": "How do I cancel an appointment?",
+    "answer": "Sign in, open My Appointments, select an eligible appointment, and choose Cancel. The system should apply the clinic's configured cancellation policy and show the updated status.",
+    "category": "appointments",
+    "keywords": [
+      "cancel",
+      "cancellation"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ005",
+    "title": "Can I change my appointment time?",
+    "question": "Can I change my appointment time?",
+    "answer": "If rescheduling is enabled, select an available replacement slot and confirm. The backend must verify the new slot before updating the appointment.",
+    "category": "appointments",
+    "keywords": [
+      "reschedule",
+      "change time"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ006",
+    "title": "Why can’t I see any available appointment slots?",
+    "question": "Why can’t I see any available appointment slots?",
+    "answer": "The selected doctor may have no slots configured for that period, or another patient may have booked them. Try another date or doctor. Availability must come from the database, not an AI-generated guess.",
+    "category": "appointments",
+    "keywords": [
+      "no availability",
+      "slots"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ007",
+    "title": "Can two patients book the same doctor at the same time?",
+    "question": "Can two patients book the same doctor at the same time?",
+    "answer": "The application should prevent conflicting bookings through server-side validation and database integrity controls. If a slot becomes unavailable before confirmation, select another slot.",
+    "category": "appointments",
+    "keywords": [
+      "double booking",
+      "conflict"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ008",
+    "title": "How do I know my appointment was confirmed?",
+    "question": "How do I know my appointment was confirmed?",
+    "answer": "Check My Appointments for the current status and appointment reference. The application should display confirmation only after the booking transaction succeeds.",
+    "category": "appointments",
+    "keywords": [
+      "confirmation",
+      "status"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ009",
+    "title": "How do I register as a patient?",
+    "question": "How do I register as a patient?",
+    "answer": "Open Patient Registration, provide the requested details, verify your phone number through the configured OTP process, and complete registration. The application should link your account to one unique patient record.",
+    "category": "patients",
+    "keywords": [
+      "register",
+      "signup",
+      "patient"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ010",
+    "title": "What if I already have an account with this phone number?",
+    "question": "What if I already have an account with this phone number?",
+    "answer": "Use the existing account's sign-in or recovery flow. The application should not create a second patient account for the same verified phone number.",
+    "category": "patients",
+    "keywords": [
+      "duplicate",
+      "existing account"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ011",
+    "title": "What is a Patient ID?",
+    "question": "What is a Patient ID?",
+    "answer": "A Patient ID is a unique identifier generated by the application for a patient record. It helps staff locate the correct record but is not, by itself, proof of identity or permission to access the record.",
+    "category": "patients",
+    "keywords": [
+      "patient ID",
+      "identifier"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ012",
+    "title": "I forgot my Patient ID. What should I do?",
+    "question": "I forgot my Patient ID. What should I do?",
+    "answer": "Use the verified account-recovery process or contact authorized clinic staff. Do not rely on a name alone to identify or access a patient record.",
+    "category": "patients",
+    "keywords": [
+      "forgot ID",
+      "recover"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ013",
+    "title": "Can I use someone else’s account to view their appointments?",
+    "question": "Can I use someone else’s account to view their appointments?",
+    "answer": "No. Patient accounts are private. Use your own verified account. Authorized staff access should be controlled by role and audited.",
+    "category": "patients",
+    "keywords": [
+      "privacy",
+      "account sharing"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ014",
+    "title": "I did not receive my OTP. What can I do?",
+    "question": "I did not receive my OTP. What can I do?",
+    "answer": "Check that the phone number is correct and can receive messages, wait briefly, and use Resend OTP if available. Resend limits and expiry rules may apply. If the issue continues, contact support.",
+    "category": "authentication",
+    "keywords": [
+      "OTP",
+      "verification",
+      "SMS"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ015",
+    "title": "How long is an OTP valid?",
+    "question": "How long is an OTP valid?",
+    "answer": "The application should display the configured expiry period when requesting a code. Expired codes must be rejected and a new code requested. Do not assume an old code remains valid.",
+    "category": "authentication",
+    "keywords": [
+      "OTP expiry",
+      "code"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ016",
+    "title": "What happens after too many incorrect OTP attempts?",
+    "question": "What happens after too many incorrect OTP attempts?",
+    "answer": "The application should limit repeated attempts and may temporarily block further verification attempts. Follow the on-screen recovery instructions or contact support.",
+    "category": "authentication",
+    "keywords": [
+      "OTP attempts",
+      "lockout"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ017",
+    "title": "How do I sign out?",
+    "question": "How do I sign out?",
+    "answer": "Use Sign Out. The server should invalidate the session, and protected pages and APIs should require authentication again.",
+    "category": "authentication",
+    "keywords": [
+      "logout",
+      "session"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ018",
+    "title": "Who can see my patient information?",
+    "question": "Who can see my patient information?",
+    "answer": "Patients should access only their own records. Authorized staff may access records required for their duties. The application should enforce these rules on the server and record sensitive administrative actions where appropriate.",
+    "category": "privacy_security",
+    "keywords": [
+      "privacy",
+      "access",
+      "patient records"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ019",
+    "title": "Is my Patient ID enough to access my records?",
+    "question": "Is my Patient ID enough to access my records?",
+    "answer": "No. A Patient ID is an identifier, not an authentication credential. The application must verify identity and authorization before returning private information.",
+    "category": "privacy_security",
+    "keywords": [
+      "security",
+      "Patient ID"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ020",
+    "title": "Can the AI assistant see all patient records?",
+    "question": "Can the AI assistant see all patient records?",
+    "answer": "The AI assistant should receive only the minimum information required for the current task and only after the backend verifies identity and permissions. It must not bypass access controls.",
+    "category": "privacy_security",
+    "keywords": [
+      "AI privacy",
+      "records"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ021",
+    "title": "What can the CareFlow AI assistant help with?",
+    "question": "What can the CareFlow AI assistant help with?",
+    "answer": "It can answer questions using the approved clinic FAQ, explain the application's booking process, help users find configured departments and doctors, and prepare an appointment request for confirmation.",
+    "category": "ai_assistant",
+    "keywords": [
+      "AI assistant",
+      "capabilities"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ022",
+    "title": "Where do the AI assistant’s answers come from?",
+    "question": "Where do the AI assistant’s answers come from?",
+    "answer": "For clinic-policy questions, the assistant should retrieve relevant entries from the approved FAQ knowledge base and answer using that evidence. The interface should indicate when no suitable source was found.",
+    "category": "ai_assistant",
+    "keywords": [
+      "RAG",
+      "sources",
+      "knowledge base"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ023",
+    "title": "What if the AI does not know the answer?",
+    "question": "What if the AI does not know the answer?",
+    "answer": "It should say that the approved information does not contain a reliable answer and suggest contacting clinic staff. It must not invent policies, doctors, fees, schedules, or medical facts.",
+    "category": "ai_assistant",
+    "keywords": [
+      "unknown answer",
+      "fallback"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ024",
+    "title": "Can the AI diagnose a medical condition?",
+    "question": "Can the AI diagnose a medical condition?",
+    "answer": "No. CareFlow AI is an administrative and informational assistant, not a diagnostic tool. It should not diagnose, prescribe treatment, or replace advice from a qualified healthcare professional.",
+    "category": "ai_assistant",
+    "keywords": [
+      "diagnosis",
+      "medical advice"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ025",
+    "title": "Can the AI decide how urgent my condition is?",
+    "question": "Can the AI decide how urgent my condition is?",
+    "answer": "No. The AI must not independently assign clinical severity or replace clinical triage. Urgent symptoms should receive a configured safety message directing the user to local emergency services or qualified clinical staff.",
+    "category": "ai_assistant",
+    "keywords": [
+      "triage",
+      "urgency",
+      "severity"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ026",
+    "title": "Can I ask the AI about clinic policies?",
+    "question": "Can I ask the AI about clinic policies?",
+    "answer": "Yes. Ask about topics covered in the approved knowledge base, such as registration, booking, cancellations, appointment status, and account access. Answers should be grounded in retrieved content.",
+    "category": "ai_assistant",
+    "keywords": [
+      "policies",
+      "FAQ"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ027",
+    "title": "How do I find a doctor by specialty?",
+    "question": "How do I find a doctor by specialty?",
+    "answer": "Open the doctor directory and filter by a department or specialty configured in the application. The AI may help with the search, but available options must come from the database.",
+    "category": "doctors_departments",
+    "keywords": [
+      "doctor",
+      "specialty",
+      "department"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ028",
+    "title": "Are the doctors and schedules shown by AI guaranteed to be available?",
+    "question": "Are the doctors and schedules shown by AI guaranteed to be available?",
+    "answer": "No. AI-generated text is not authoritative availability. Confirmed options must be retrieved from the live application database and revalidated by the backend when booking.",
+    "category": "doctors_departments",
+    "keywords": [
+      "doctor availability",
+      "schedule"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ029",
+    "title": "How do I report a technical problem?",
+    "question": "How do I report a technical problem?",
+    "answer": "Use the configured support contact or report-issue feature. Include the error message and approximate time, but do not send passwords, OTPs, or unnecessary medical details.",
+    "category": "support",
+    "keywords": [
+      "support",
+      "bug",
+      "issue"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ030",
+    "title": "What should I do if the application is unavailable?",
+    "question": "What should I do if the application is unavailable?",
+    "answer": "Retry after a short wait. If the issue persists, contact the configured support team. The application should show a clear error and avoid displaying a success message when an operation has failed.",
+    "category": "support",
+    "keywords": [
+      "outage",
+      "error"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ031",
+    "title": "Who can add or update patient records?",
+    "question": "Who can add or update patient records?",
+    "answer": "Only authenticated staff with appropriate permissions should create or update patient records. The server must validate each request and record important changes in an audit log.",
+    "category": "staff_admin",
+    "keywords": [
+      "admin",
+      "staff",
+      "patient records"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ032",
+    "title": "Who assigns appointment priority?",
+    "question": "Who assigns appointment priority?",
+    "answer": "Priority must follow clinic-approved procedures and be assigned or reviewed by authorized clinical staff. Patients and the AI assistant must not be able to self-assign a high clinical priority.",
+    "category": "staff_admin",
+    "keywords": [
+      "priority",
+      "staff"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ033",
+    "title": "What should staff do if two bookings conflict?",
+    "question": "What should staff do if two bookings conflict?",
+    "answer": "The backend should reject the conflicting booking and ask the user to choose another available slot. Staff should follow the application's conflict-resolution workflow rather than bypassing integrity checks.",
+    "category": "staff_admin",
+    "keywords": [
+      "conflict",
+      "staff"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ034",
+    "title": "Does the FAQ provide medical advice?",
+    "question": "Does the FAQ provide medical advice?",
+    "answer": "No. This knowledge base describes application workflows and general service information. It is not a source for diagnosis, treatment, medication dosing, or emergency assessment.",
+    "category": "general",
+    "keywords": [
+      "medical disclaimer"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  },
+  {
+    "id": "CFFAQ035",
+    "title": "Are clinic hours, fees, and cancellation windows listed here?",
+    "question": "Are clinic hours, fees, and cancellation windows listed here?",
+    "answer": "Only values explicitly configured by the clinic are authoritative. If the knowledge base does not contain a verified value, the assistant should say it does not know and direct the user to staff. Do not infer or invent these values.",
+    "category": "general",
+    "keywords": [
+      "hours",
+      "fees",
+      "policy"
+    ],
+    "source": "CareFlow AI demo FAQ (synthetic; verify against actual clinic policies before production)",
+    "language": "en",
+    "approved": false
+  }
+]

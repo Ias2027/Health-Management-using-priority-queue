@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareFlow AI — Health Management</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+    <!-- Login Screen -->
+    <div id="login-screen" class="login-screen">
+        <div class="login-bg">
+            <div class="floating-shapes"></div>
+            <div class="floating-shapes shape-2"></div>
+            <div class="floating-shapes shape-3"></div>
+        </div>
+        <div class="login-container">
+            <div class="login-card animate-fade-in">
+                <div class="hospital-logo">
+                    <div class="logo-icon">
+                        <span class="cross-v"></span>
+                        <span class="cross-h"></span>
+                    </div>
+                    <h1>CareFlow AI</h1>
+                    <p class="subtitle">Health Management</p>
+                </div>
+                
+                <div id="login-error" class="hidden" style="color: #ef4444; background: rgba(239, 68, 68, 0.15); padding: 10px; border-radius: 8px; margin-bottom: 15px; text-align: center; font-size: 0.9rem;"></div>
+                
+                <div class="auth-section-label"><span class="auth-step">01</span><div><strong>Administrator access</strong><small>For authorized hospital staff only</small></div></div>
+                <div class="form-group">
+                    <label for="login-username" class="floating-label">Admin username</label>
+                    <input type="text" id="login-username" placeholder=" " autocomplete="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password" class="floating-label">Password</label>
+                    <input type="password" id="login-password" placeholder=" " autocomplete="current-password" required>
+                </div>
+                <button id="btn-admin-login" class="btn btn-primary auth-submit" style="width:100%">Sign in securely <span aria-hidden="true">→</span></button>
+
+                <div class="divider"><span>OR BOOK AS A PATIENT</span></div>
+
+                <div class="auth-section-label"><span class="auth-step">02</span><div><strong>Patient sign-in</strong><small>Verify your phone to access your bookings</small></div></div>
+                <div class="form-group">
+                    <label for="guest-name" class="floating-label">Full name</label>
+                    <input type="text" id="guest-name" placeholder=" " autocomplete="name" maxlength="100">
+                </div>
+                <div class="form-group">
+                    <label for="guest-phone" class="floating-label">Mobile number</label>
+                    <input type="tel" id="guest-phone" placeholder=" " autocomplete="tel" inputmode="numeric" maxlength="10">
+                </div>
+                <div class="otp-row">
+                    <div class="form-group otp-input-wrap">
+                        <label for="guest-otp" class="floating-label">6-digit verification code</label>
+                        <input type="text" id="guest-otp" placeholder=" " inputmode="numeric" autocomplete="one-time-code" maxlength="6">
+                    </div>
+                    <button id="btn-send-otp" class="btn btn-outline otp-button" type="button">Send code</button>
+                </div>
+                <button id="btn-guest-login" class="btn btn-outline auth-submit" style="width:100%">Verify & continue <span aria-hidden="true">→</span></button>
+                <p class="login-footer"><span class="secure-dot"></span> Your patient access is tied to your verified phone number.</p>
+                <p class="login-disclaimer">Phone verification is provided by the configured SMS service. Local development uses a mock provider.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- App Shell -->
+    <div id="app-shell" class="app-shell hidden">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <div class="logo-icon-sm">
+                        <span class="cross-v"></span>
+                        <span class="cross-h"></span>
+                    </div>
+                    <div>
+                        <h2 style="font-size: 1.1rem; font-weight: 700;">CareFlow AI</h2>
+                        <p style="font-size: 0.8rem; color: #94a3b8;">HMS</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="sidebar-nav" class="sidebar-nav">
+                <!-- Nav items populated by JS -->
+            </div>
+            
+            <div class="sidebar-footer">
+                <div class="user-info">
+                    <div id="user-avatar" class="user-avatar">U</div>
+                    <div style="flex: 1; overflow: hidden;">
+                        <div id="user-name" style="font-weight: 600; font-size: 0.95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">User</div>
+                        <div id="user-role" style="color: #94a3b8; font-size: 0.8rem; text-transform: capitalize;">Role</div>
+                    </div>
+                </div>
+                <button id="btn-logout" class="btn btn-logout">Logout</button>
+            </div>
+        </aside>
+        
+        <main class="main-content">
+            <header class="top-bar">
+                <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <h1 id="page-title">Dashboard</h1>
+                <div id="current-date" class="current-date"></div>
+            </header>
+            
+            <div id="content-area" class="content-area">
+                <!-- Dynamic Content -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Modal Overlay -->
+    <div id="modal-overlay" class="modal-overlay hidden">
+        <div class="modal animate-scale-in">
+            <div class="modal-header">
+                <h3 id="modal-title" style="margin:0; font-size: 1.25rem;">Modal Title</h3>
+                <button id="modal-close" class="modal-close">&times;</button>
+            </div>
+            <div id="modal-body" class="modal-body">
+                <!-- Dynamic Body -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/patients.js"></script>
+    <script src="js/doctors.js"></script>
+    <script src="js/appointments.js"></script>
+    <script src="js/assistant.js"></script>
+</body>
+</html>

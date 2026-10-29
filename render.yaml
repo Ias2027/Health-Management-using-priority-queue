@@ -1,0 +1,42 @@
+services:
+  - type: web
+    name: careflow-ai
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/auth/status
+    autoDeployTrigger: 'off'
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: production
+      - key: SESSION_COOKIE_SECURE
+        value: "true"
+      - key: CARE_AI_DEMO_APPROVAL_ENABLED
+        value: "false"
+      - key: DB_URL
+        sync: false
+      - key: DB_USERNAME
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: HMS_ADMIN_USERNAME
+        sync: false
+      - key: HMS_ADMIN_PASSWORD
+        sync: false
+      - key: OTP_PROVIDER
+        value: none
+      - key: TWILIO_ACCOUNT_SID
+        sync: false
+      - key: TWILIO_AUTH_TOKEN
+        sync: false
+      - key: TWILIO_FROM_NUMBER
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: CARE_AI_MODEL
+        sync: false
+      - key: CARE_AI_BASE_URL
+        value: https://api.openai.com/v1
+      - key: JAVA_TOOL_OPTIONS
+        value: -XX:MaxRAMPercentage=70.0 -XX:+UseSerialGC
